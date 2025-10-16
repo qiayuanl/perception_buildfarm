@@ -1,0 +1,36 @@
+Package: ros-jazzy-livox-ros-driver2-dbgsym
+Package-Type: ddeb
+Architecture: arm64
+Version: 0-2025.10.16.21.52
+Auto-Built-Package: debug-symbols
+Priority: optional
+Section: debug
+Source: ros-jazzy-livox-ros-driver2
+Maintainer: feng <dev@livoxtech.com>
+Installed-Size: 11252
+Depends: ros-jazzy-livox-ros-driver2 (= 0-2025.10.16.21.52)
+Filename: ./ros-jazzy-livox-ros-driver2-dbgsym_0-2025.10.16.21.52_arm64.ddeb
+Size: 10038824
+MD5sum: 83bc92e6b20f26f9439b87136f4109a4
+SHA1: 0b2607934d7c9bbe3ce2d142228de475b0a63c79
+SHA256: db110f5ede0d8cc1929d5d0f608ffe02803787a66a522cc8909827e4e57ff383
+SHA512: c7ebc5101561574596f5e81d82c90230ad525d052872f2b1c2be673d26fa453436c6338b31b7dba804ab7d0171c6941cc437627a36aaa58803a3e705d1011750
+Description: debug symbols for ros-jazzy-livox-ros-driver2
+Build-Ids: 00d24a875edc9aa91ca30148bfbd5f0fb038bcad 0ab3f1b0ced4332a769b89d227200ee2a29406ed 266c75baf92e9a1dacab47fe06fd7a331c9a00ca 30b58b8c98c63a3f334ce24b535d810c22e58e10 3e104d753a0587d2cfb2cb38c18885e25b3d01a0 6bb15bbb5e712ab19927a54daa319a05a6025422 9a3c8e6497bcdbb47d1d3e3424a8afa80b97a1d2 a4fc1936ae7ae6ecac0ead339971fcbff0ed7f30 a5a6759dbe17fb7a1eba4b3550489187a09afbf7 ac5cda60227faaf71ad6684d0d7edb1aaeefa257 be47ceb58caf3f801237af0acbfb3ced3c0127c9 dde8104781658fcf38441c48483d5241c76e9574 de464c786a4e3e78fb240b2061ffc3ddb5abdc43 f766e1c64a3fd01aabaab7e15c5d17329aca73cb
+
+Package: ros-jazzy-livox-ros-driver2
+Architecture: arm64
+Version: 0-2025.10.16.21.52
+Priority: optional
+Section: misc
+Maintainer: feng <dev@livoxtech.com>
+Installed-Size: 7905
+Depends: libc6 (>= 2.38), libconsole-bridge1.0 (>= 1.0.1+dfsg2), libgcc-s1 (>= 4.5), libpython3.12t64 (>= 3.12.1), libstdc++6 (>= 13.1), ros-jazzy-fastcdr, git, libapr1-dev, libaprutil1-dev, libpcl-dev, ros-jazzy-pcl-conversions, ros-jazzy-rcl-interfaces, ros-jazzy-rclcpp, ros-jazzy-rclcpp-components, ros-jazzy-rcutils, ros-jazzy-rosbag2, ros-jazzy-rosidl-default-runtime, ros-jazzy-sensor-msgs, ros-jazzy-std-msgs
+Filename: ./ros-jazzy-livox-ros-driver2_0-2025.10.16.21.52_arm64.deb
+Size: 755056
+MD5sum: e8c0f3f5d0a3e77bb7c8cec7212491d3
+SHA1: ae458b242aa3593cc6dbdf596bd6e67d3c0c438a
+SHA256: 4ddd7c125255f9be4c6e6e9f0ac13a92d2220721a13f2cd7395294c6a19f2077
+SHA512: e803723c96685c9f55ab8bc937bda3271cdecf5f6923094023b7a332b5c7e7111252db957299a8103ea15987d28b233f815521cd9c0b0525d4a9b5f9c7e22fb0
+Description: The ROS device driver for Livox 3D LiDARs, for ROS2
+

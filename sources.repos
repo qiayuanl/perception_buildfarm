@@ -1,0 +1,5 @@
+repositories:
+  livox_ros_driver2:
+    type: git
+    url: https://github.com/qiayuanl/livox_ros_driver2
+    version: 96cabbfcda1898a6615f539d157ba662d364ef23
